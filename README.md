@@ -17,23 +17,6 @@ Program ini merupakan contoh penerapan algoritma **Brute Force**, yaitu mencoba 
 | Harga Barang B | Rp3.000 |
 | Harga Barang C | Rp5.000 |
 
-## Kode Program
-
-```python
-uang_total = 10000
-harga_A = 2000
-harga_B = 3000
-harga_C = 5000
-
-for A in range(uang_total // harga_A + 1):
-    for B in range(uang_total // harga_B + 1):
-        for C in range(uang_total // harga_C + 1):
-            total = (A * harga_A) + (B * harga_B) + (C * harga_C)
-
-            if total <= uang_total:
-                print(f"A={A}, B={B}, C={C} -> Total: {total}")
-```
-
 ## Cara Kerja Program
 
 1. Menentukan jumlah uang yang tersedia sebesar Rp10.000.
@@ -64,28 +47,6 @@ A=0, B=1, C=1 -> Total: 8000
 - Brute Force Algorithm
 - String Formatting (f-string)
 
-## Struktur Repository
-
-```text
-python-kombinasi-belanja-bruteforce/
-│
-├── kombinasi_belanja.py
-├── README.md
-└── .gitignore
-```
-
-## Cara Menjalankan Program
-
-1. Pastikan Python 3 telah terinstal.
-2. Simpan kode program dalam file `kombinasi_belanja.py`.
-3. Buka terminal atau command prompt.
-4. Jalankan perintah berikut:
-
-```bash
-python kombinasi_belanja.py
-```
-
-5. Program akan menampilkan seluruh kombinasi pembelian yang memenuhi batas anggaran.
 
 ## Tujuan Program
 
